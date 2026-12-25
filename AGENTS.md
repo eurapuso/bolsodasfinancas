@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+- Keep the demonstration fixtures, financial calculations and replaceable FinanceService contract in src/lib/finance.ts; the interface must not duplicate financial totals.
+- Stage 1 uses only in-memory page-session conversations and local fixtures, with no backend, credentials or AI calls; activate external integrations only as an explicitly explained Stage 2.
